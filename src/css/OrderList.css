@@ -1,0 +1,124 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  grid-template-rows: repeat(2, 1fr); /* 2 rows */
+  width: 100%; /* Fill the viewport width */
+  height: 100vh; /* Fill the viewport height */
+  gap: 10px; /* Optional: Add some space between boxes */
+  position: relative; /* Position relative for absolute positioning of dragged boxes */
+
+  /*background-color: #4a90e2;
+  */
+  }
+
+.box {
+  background-color: #4a90e2;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  width: 100%; /* Fill the grid cell */
+  height: 100%; /* Fill the grid cell */
+  transition: background-color 0.3s;
+}
+
+.style {
+  width: 100%;
+  height: '80px';
+  margin: '10px';
+  color: 'white';
+  display: 'flex';
+  align-Items: 'center';
+  justify-Content: 'center';
+  cursor: 'move';
+}
+
+.centered-container1 {
+/*  display: flex; */
+  flex-direction: column; /* Stack items vertically */
+  align-items: flex-start; /* Center horizontally */
+  justify-content: flex-start; /* Center vertically (if height is defined) */
+
+  background: #4a90e2;
+  /*justify-content: center; /* Center vertically (if height is defined) */
+  /*height: 100vh; /* Optional: Make sure it takes the full height of the viewport */
+}
+
+/* 新增：对齐表格 */
+.aligned-table {
+  /* width: 100%; */
+  border-collapse: collapse;
+/*  table-layout: fixed; /* 固定列宽，保证横向对齐 */
+  font-family: inherit;
+}
+
+/* 表头居中 */
+.aligned-table thead th {
+  text-align: center;
+  padding: 10px 8px;
+  background: #e6ecec;
+  font-weight: 700;
+  border-bottom: 2px solid #cfcfcf;
+}
+
+/* 单元格垂直居中并加内边距 */
+.aligned-table td {
+  padding: 8px;
+  vertical-align: middle; /* 纵向居中 */
+  border-bottom: 1px solid #e6e6e6;
+}
+
+/* label 固定宽度，input 占满剩余空间，水平对齐 */
+.aligned-table label {
+  display: inline-block;
+  width: 110px; /* 调整为你需要的 label 宽度 */
+  text-align: right;
+  margin-right: 10px;
+  font-weight: 500;
+}
+
+.aligned-table input[type="text"],
+.aligned-table input[type="email"],
+.aligned-table input[type="password"] {
+  width: calc(100% - 100px); /* 预留 label 空间 */
+  box-sizing: border-box;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+/* 按钮对齐 */
+.aligned-table button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+/* 可选：窄屏处理 */
+@media (max-width: 640px) {
+  .aligned-table, .aligned-table thead, .aligned-table tbody, .aligned-table th, .aligned-table td, .aligned-table tr {
+    display: block;
+  }
+  .aligned-table thead { display:none; }
+  .aligned-table td {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  .aligned-table label { width: 30%; text-align: left; margin-right: 6px; }
+  .aligned-table input { width: 70%; }
+}
+
+/* Set specific column widths */
+.aligned-table th:first-child,
+.aligned-table td:first-child {
+  width: 50%; /* Adjust as needed */
+}
+
+.aligned-table th:last-child,
+.aligned-table td:last-child {
+  width: 50%; /* Adjust as needed */
+}

@@ -1,0 +1,32 @@
+.dt-table {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  
+  gap: 0.25rem;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+
+}
+.dt-header {
+  display: grid;
+  /*grid-template-columns: repeat(4, 1fr) auto; /* 4 columns + actions */
+  grid-template-columns: repeat(6, 1fr) ; /* 4 columns + actions */
+  background: #f5f5f5;
+  font-weight: 600;
+  align-items: left;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+.dt-row {
+
+  display: grid;
+  grid-template-columns: repeat(6, 1fr) ;
+  align-items: left;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+.dt-cell { padding: 0 8px;border-inline: 1px solid green; }
+.dt-cell-header { padding-left: 12px; }
+.dt-footer { display:flex; gap:8px; align-items:center; padding:8px 0; }
+.dt-page-indicator { margin: 0 8px; }

@@ -1,0 +1,28 @@
+.header_class {
+    display: flex; 
+    background-color: linear-gradient(to right, rgba(0, 200, 255, 1), rgba(0, 200, 255, 0));
+}
+.div_class {
+    display: flex; 
+    position: relative;
+    width: 100%;
+    
+}
+.nav_class {
+    width: 15%;
+    position: relative;
+    height: 100%;
+    background-color: aqua;
+    min-height: 100vh;  /* Ensure it covers at least the viewport height */
+    overflow: auto;     /* Allow content to scroll if it exceeds the viewport */
+}
+.main_class {
+   
+   width: 85%;
+   height: 100%;
+   position: relative;  
+   background-color: rgb(141, 153, 154);
+   overflow: auto;     /* Allow content to scroll if it exceeds the viewport */
+   min-height: 100vh;  /* Ensure it covers at least the viewport height */
+   overflow: auto;     /* Allow content to scroll if it exceeds the viewport */
+}

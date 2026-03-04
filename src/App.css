@@ -1,0 +1,23 @@
+
+html, body {
+  height: 100%; /* Ensure the body takes up the full height of the viewport */
+  margin: 0;    /* Remove default margin */
+  padding: 0;
+
+}
+
+
+.app-background {
+  background: #f0f0f0; /* Example background color */
+  display: flex;       /* Use flexbox to control the layout */
+  flex-direction: column; /* Column layout for child components */
+  min-height: 100vh;  /* Ensure it covers at least the viewport height */
+ /* align-items: center; /*The screen is align to center*/
+  /*  */
+  margin: 0;         /* Remove default margin */
+  padding: 0;        /* Remove default padding */
+  flex: 1;           /* Allow the container itself to stretch */
+  overflow: auto;     /* Allow content to scroll if it exceeds the viewport */
+  
+  /* align-items: center;   parent aligns items vertically */
+}

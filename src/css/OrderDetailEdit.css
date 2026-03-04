@@ -1,0 +1,68 @@
+/* OrderDetailEdit.css */
+.aligned-table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+}
+
+.aligned-table th {
+    background-color: #f2f2f2;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.aligned-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.aligned-table td:first-child {
+    text-align: right;
+    width: 120px;
+    font-weight: bold;
+}
+
+.aligned-table input,
+.aligned-table select {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.aligned-table input:focus,
+.aligned-table select:focus {
+    outline: none;
+    border-color: #4CAF50;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.centered-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.deliver-button {
+    padding: '10px 30px';
+    margin-right: '20px';
+    background-Color: '#4CAF50';
+    color: 'white';
+    border: 'none';
+
+}
+/* Set specific column widths */
+.aligned-table th:first-child,
+.aligned-table td:first-child {
+  width: 50%; /* Adjust as needed */
+}
+
+.aligned-table th:last-child,
+.aligned-table td:last-child {
+  width: 50%; /* Adjust as needed */
+}

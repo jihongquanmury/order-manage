@@ -1,0 +1,56 @@
+.login-page {
+  min-height: 100vh;      /* 占满视口高度 */
+  display: flex;
+  justify-content: center; /* 水平居中 */
+  align-items: center;     /* 垂直居中 */
+}
+
+.src-image {
+  width: '100px';
+  height: 100px;
+  border-Radius: '50%';
+  margin: '50px';
+  padding: 10px;
+}
+.image-container {
+  text-align: right; /* Assuming this is the class of the parent */
+}
+.table-1 {
+  width: 100%; /* Make the table take the full width of the container */
+ /* border-collapse: collapse; /* Ensure there are no gaps between cells */
+}
+
+.tbody-td, .tbody-td2 {
+  padding: 10px; /* Add some padding for a better look */
+  
+}
+
+.tbody-td2 {
+  text-align: right; /* Align the text to the right */
+}
+
+.login-form {
+  width: 20%;
+  height: 100%;
+  margin-top: 50px;
+  background-color: rgb(116, 160, 173);
+  border-radius: 5%;
+}
+
+.table-2 {
+  /*width: 50%; /* Make the table take the full width of the container */
+ /* border-collapse: collapse; /* Ensure there are no gaps between cells */
+  text-align: center;
+}
+.centered-container {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  align-items: center; /* Center horizontally */
+  /*justify-content: center; /* Center vertically (if height is defined) */
+  /*height: 100vh; /* Optional: Make sure it takes the full height of the viewport */
+}
+
+.login-form-p {
+  color:red;
+  text-align: center;
+}

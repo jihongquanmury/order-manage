@@ -1,0 +1,50 @@
+
+
+.image-container {
+  text-align: right; /* Assuming this is the class of the parent */
+}
+.table-1 {
+  width: 100%; /* Make the table take the full width of the container */
+ /* border-collapse: collapse; /* Ensure there are no gaps between cells */
+}
+
+
+
+
+
+.registerlogin-form {
+  margin-top: 100px;
+  background-color: rgb(83, 125, 139);
+  width:600px;
+  justify-content: center; /* 新增，使子元素水平居中 */
+  text-align: center;
+  
+
+}
+
+.table-2 {
+  /*width: 50%; /* Make the table take the full width of the container */
+ /* border-collapse: collapse; /* Ensure there are no gaps between cells */
+  text-align: center;
+}
+.centered-container {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  align-items: center; /* Center horizontally */
+  /*justify-content: center; /* Center vertically (if height is defined) */
+  /*height: 100vh; /* Optional: Make sure it takes the full height of the viewport */
+}
+
+.login-form-p {
+  color:red;
+  text-align: center;
+}
+.header {
+
+  text-align: center;
+  
+}
+
+.header h1 {
+  margin: 0;
+}
